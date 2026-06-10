@@ -1,7 +1,7 @@
-# Project Title
+# A11Y Demo
 
 <!-- What's this project about? Who is it for? -->
-A {{ FRAMEWORK }} project for {{ AUDIENCE }} that does {{ PURPOSE }}.
+A demo project for GSA Next SA2 demo that shows our accessibility issue templates.
 
 <!-- 
 Example: 
