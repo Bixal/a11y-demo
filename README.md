@@ -1,4 +1,4 @@
-# A11Y Demo
+# A11Y Issues Demo
 
 <!-- What's this project about? Who is it for? -->
 A demo project for GSA Next SA2 demo that shows our accessibility issue templates.
